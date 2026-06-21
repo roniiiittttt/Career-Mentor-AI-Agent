@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="CareerPilot AI turns career uncertainty into an evidence-backed weekly plan." />
+    <meta name="theme-color" content="#10130f" />
+    <title>CareerPilot AI — From uncertain to undeniable</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="CareerPilot home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>CareerPilot <b>AI</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#architecture">Architecture</a>
+        <span class="privacy-pill"><span></span> Private by design</span>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" id="intake-view">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>✦</span> Your career, now with a strategy team</div>
+          <h1>From uncertain<br />to <em>undeniable.</em></h1>
+          <p class="lead">
+            Five specialist agents turn your experience, constraints, and target role into a focused plan that creates proof—not another pile of courses.
+          </p>
+          <div class="proof-row" aria-label="Product benefits">
+            <div><strong>5</strong><span>specialist agents</span></div>
+            <div><strong>&lt; 60s</strong><span>to a clear plan</span></div>
+            <div><strong>0</strong><span>résumés stored</span></div>
+          </div>
+          <div class="quote-card">
+            <span class="quote-mark">“</span>
+            <p>Stop asking “What should I learn?”<br /><strong>Start asking “What can I prove?”</strong></p>
+          </div>
+        </div>
+
+        <div class="intake-card" aria-labelledby="intake-title">
+          <div class="card-topline">
+            <div>
+              <span class="step-kicker">Career mission · 01</span>
+              <h2 id="intake-title">Set your destination</h2>
+            </div>
+            <span class="secure-badge">⌁ Secure intake</span>
+          </div>
+
+          <div class="demo-strip">
+            <span>Try a story</span>
+            <button type="button" class="demo-chip" data-demo="analyst">Analyst → Data Scientist</button>
+            <button type="button" class="demo-chip" data-demo="engineer">Student → Software Engineer</button>
+          </div>
+
+          <form id="career-form">
+            <div class="field-grid">
+              <label>
+                <span>Where are you now?</span>
+                <input id="current-role" name="current_role" value="Business Analyst" required maxlength="80" />
+              </label>
+              <label>
+                <span>Where are you going?</span>
+                <input id="target-role" name="target_role" value="Data Scientist" required maxlength="80" />
+              </label>
+            </div>
+
+            <label class="resume-field">
+              <span>Your evidence so far <small>Paste résumé or a quick career summary</small></span>
+              <textarea id="resume-text" name="resume_text" rows="7" maxlength="12000" placeholder="e.g. 2 years in analytics, built SQL dashboards, automated weekly reporting with Python...">Aarav Mehta
+Business Analyst with 2 years of experience. Built SQL dashboards used by 40+ stakeholders, automated weekly reporting in Python and reduced manual work by 6 hours per week. Ran an A/B analysis for onboarding changes. Familiar with pandas, scikit-learn and data visualization.</textarea>
+              <span class="textarea-meta"><b id="char-count">0</b> / 12,000 <i>Contact details are redacted before analysis</i></span>
+            </label>
+
+            <div class="constraint-row">
+              <label>
+                <span>Experience</span>
+                <select id="experience" name="experience_years">
+                  <option value="0">Just starting</option>
+                  <option value="1">1 year</option>
+                  <option value="2" selected>2 years</option>
+                  <option value="4">3–5 years</option>
+                  <option value="7">6–9 years</option>
+                  <option value="10">10+ years</option>
+                </select>
+              </label>
+              <label>
+                <span>Hours / week</span>
+                <select id="hours" name="weekly_hours">
+                  <option value="4">4 hours</option>
+                  <option value="8" selected>8 hours</option>
+                  <option value="12">12 hours</option>
+                  <option value="16">16 hours</option>
+                </select>
+              </label>
+              <label>
+                <span>Time horizon</span>
+                <select id="timeline" name="timeline_weeks">
+                  <option value="4">4 weeks</option>
+                  <option value="8" selected>8 weeks</option>
+                  <option value="12">12 weeks</option>
+                  <option value="16">16 weeks</option>
+                </select>
+              </label>
+            </div>
+
+            <button class="primary-button" id="launch-button" type="submit">
+              <span>Build my career strategy</span><b>→</b>
+            </button>
+            <p class="form-note"><span>◉</span> Demo mode uses curated career signals. Add a Gemini key to unlock live ADK reasoning.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="process-section" id="how">
+        <div class="section-heading">
+          <span>Not a chatbot. A coordinated team.</span>
+          <h2>Each agent has one job—and shows its work.</h2>
+        </div>
+        <div class="agent-cards">
+          <article><b>01</b><span class="agent-icon coral">⌁</span><h3>Profile Scout</h3><p>Finds transferable proof in the work you have already done.</p></article>
+          <article><b>02</b><span class="agent-icon lilac">◎</span><h3>Market Radar</h3><p>Maps the signals hiring teams expect for your target role.</p></article>
+          <article><b>03</b><span class="agent-icon green">△</span><h3>Gap Analyst</h3><p>Ranks the few gaps that matter—without generic advice.</p></article>
+          <article><b>04</b><span class="agent-icon yellow">↗</span><h3>Pathfinder</h3><p>Builds a feasible weekly sprint around your constraints.</p></article>
+          <article><b>05</b><span class="agent-icon blue">◇</span><h3>Challenge Coach</h3><p>Pressure-tests your story with role-specific questions.</p></article>
+        </div>
+      </section>
+
+      <section class="architecture-callout" id="architecture">
+        <div><span class="mono">GOOGLE ADK × MCP</span><h2>Parallel intelligence.<br />One coherent plan.</h2></div>
+        <div class="mini-architecture" aria-label="Agent architecture diagram">
+          <span>Secure intake</span><i>→</i><span>Profile Scout</span><i>→</i>
+          <strong><small>parallel</small>Market · Gap · Coach</strong><i>→</i><span>Pathfinder</span>
+        </div>
+      </section>
+
+      <section class="dashboard hidden" id="dashboard-view" aria-live="polite">
+        <div class="dash-header">
+          <button class="back-button" id="back-button" type="button">← New mission</button>
+          <div class="dash-brand"><span class="live-dot"></span> Mission complete · <b id="request-id">CP</b></div>
+          <button class="print-button" id="print-button" type="button">Export plan ↗</button>
+        </div>
+
+        <div class="analysis-stage" id="analysis-stage">
+          <div class="orbital-loader"><span></span><i></i><b>CP</b></div>
+          <p class="mono">CAREER INTELLIGENCE IN PROGRESS</p>
+          <h2 id="analysis-title">Mapping your transferable evidence…</h2>
+          <div class="pipeline" id="pipeline">
+            <div class="active"><i>01</i><span>Profile Scout<small>Reading evidence</small></span><b>•••</b></div>
+            <div><i>02</i><span>Market Radar<small>Waiting</small></span><b>○</b></div>
+            <div><i>03</i><span>Gap Analyst<small>Waiting</small></span><b>○</b></div>
+            <div><i>04</i><span>Pathfinder<small>Waiting</small></span><b>○</b></div>
+            <div><i>05</i><span>Challenge Coach<small>Waiting</small></span><b>○</b></div>
+          </div>
+          <p class="privacy-line">🔒 Personally identifiable details are stripped before agents see your evidence.</p>
+        </div>
+
+        <div class="results hidden" id="results">
+          <div class="result-intro">
+            <div><span class="mono">YOUR CAREER SIGNAL REPORT</span><h1 id="result-greeting">Aarav, your path is clear.</h1><p id="result-summary"></p></div>
+            <div class="score-card">
+              <span>Role readiness</span>
+              <div class="score-ring" id="score-ring"><strong id="score-number">68</strong><small>/ 100</small></div>
+              <p>Projected <b id="score-delta">+16</b> with this sprint</p>
+            </div>
+          </div>
+
+          <div class="result-grid">
+            <article class="panel gaps-panel">
+              <div class="panel-title"><div><span>01 · SIGNAL GAP</span><h2>What to prove next</h2></div><small>Priority order</small></div>
+              <div id="gaps-list"></div>
+            </article>
+
+            <article class="panel strengths-panel">
+              <div class="panel-title"><div><span>02 · YOUR EDGE</span><h2>Proof to lead with</h2></div></div>
+              <ul id="strengths-list"></ul>
+              <div class="agent-note"><span>⌁</span><p><b>Profile Scout says</b>Your current role is not baggage. It is domain context your competition may not have.</p></div>
+            </article>
+
+            <article class="panel sprint-panel">
+              <div class="panel-title"><div><span>03 · EXECUTION</span><h2>Your first 4-week sprint</h2></div><small id="hours-badge">8h / week</small></div>
+              <div class="sprint-list" id="sprint-list"></div>
+            </article>
+
+            <article class="panel project-panel">
+              <div class="panel-title"><div><span>04 · PORTFOLIO ANCHOR</span><h2>Build one thing that compounds</h2></div></div>
+              <div class="project-visual"><span>CASE<br />STUDY</span><i></i><i></i><i></i></div>
+              <h3 id="project-name"></h3>
+              <p id="project-brief"></p>
+              <div class="deliverable"><span>Final proof</span><b id="project-deliverable"></b></div>
+              <div class="signal-tags" id="signal-tags"></div>
+            </article>
+
+            <article class="panel coach-panel">
+              <div class="panel-title"><div><span>05 · PRESSURE TEST</span><h2>Your first interview challenge</h2></div><small>Challenge Coach</small></div>
+              <blockquote id="interview-question"></blockquote>
+              <button type="button" id="next-question">Show another question →</button>
+            </article>
+
+            <article class="panel trace-panel">
+              <div class="panel-title"><div><span>AGENT TRACE</span><h2>How the plan was made</h2></div><small class="verified">✓ Inspectable</small></div>
+              <div id="trace-list"></div>
+            </article>
+          </div>
+
+          <div class="safety-banner"><div><span>◉</span><strong>Privacy receipt</strong></div><ul id="safety-list"></ul></div>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>CareerPilot AI · Built for the Kaggle AI Agents Capstone</span><span>ADK · MCP · Human-in-the-loop · Privacy by design</span></footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
+

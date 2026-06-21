@@ -1,0 +1,2 @@
+"""Career intelligence MCP server."""
+
